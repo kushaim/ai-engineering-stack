@@ -8,8 +8,8 @@
 
 <sub>Not a link dump — every tool here I've shipped with, run in production, or evaluated hands-on for a real project. **★ = day-to-day core.**</sub>
 
-[![Profile](https://img.shields.io/badge/GitHub-kushaim-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kushaim)
-[![Flagship](https://img.shields.io/badge/Flagship-practice--fusion--mcp-0a0a14?style=for-the-badge&logo=fhir&logoColor=white)](https://github.com/kushaim/practice-fusion-mcp)
+[![Profile](https://img.shields.io/badge/GitHub-CDVolvik-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/CDVolvik)
+[![Flagship](https://img.shields.io/badge/Flagship-practice--fusion--mcp-0a0a14?style=for-the-badge&logo=fhir&logoColor=white)](https://github.com/CDVolvik/practice-fusion-mcp)
 [![Website](https://img.shields.io/badge/R21-Digital-E94560?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.r21digital.com/)
 
 </div>
@@ -56,12 +56,14 @@
 
 | | Tool | What I use it for |
 |---|---|---|
-| ★ | **[Model Context Protocol](https://modelcontextprotocol.io/)** | The standard I write servers/tools against — [my published server](https://github.com/kushaim/practice-fusion-mcp). |
+| ★ | **[Model Context Protocol](https://modelcontextprotocol.io/)** | The standard I write servers/tools against — [my published server](https://github.com/CDVolvik/practice-fusion-mcp). |
 | ★ | **[Make.com](https://www.make.com/)** | Production automation orchestration for client work. |
 | ★ | **[n8n](https://n8n.io/)** + **[n8n-mcp](https://github.com/czlonkowski/n8n-mcp)** | Self-hostable workflow automation + AI nodes. |
 | | **[Relevance AI](https://relevanceai.com/)** | Agent + tool marketplace platform. |
 | | **[Rasa](https://github.com/RasaHQ/rasa)** | Open-source conversational NLU / dialogue framework. |
 | | **[Huginn](https://github.com/huginn/huginn)** | Self-hosted "agents that watch and act." |
+| | **[Context7](https://context7.com/)** · **[Playwright MCP](https://github.com/microsoft/playwright-mcp)** | Live library docs and browser control, as MCP tools. |
+| | **[ClickUp](https://clickup.com/)** · **[Metricool](https://metricool.com/)** · **[NotebookLM](https://notebooklm.google/)** | Business systems wired to agents over MCP rather than scraped. |
 
 ## 🧠 RAG, Retrieval, Search & Scraping
 
@@ -121,11 +123,22 @@
 | | **[Retool](https://retool.com/)** · **[Appsmith](https://github.com/appsmithorg/appsmith)** | Internal tools & admin panels. |
 | | **[WeWeb](https://www.weweb.io/)** · **[Firebase Studio](https://studio.firebase.google.com/)** · **[Emergent](https://app.emergent.sh/)** | No/low-code builders (evaluated). |
 
+## 📱 Mobile & Cross-Platform
+
+| | Tool | What I use it for |
+|---|---|---|
+| ★ | **[Flutter](https://flutter.dev/)** / **[Dart](https://dart.dev/)** | One codebase to six targets. Shipped a tournament + catch-logging app that has been in the field since 2025. |
+| ★ | **[PWA](https://web.dev/explore/progressive-web-apps)** | For when a store listing is the wrong answer. I write the service worker by hand because the caching rules are specific to the app and a plugin buries them. |
+| | **[App Store Connect](https://appstoreconnect.apple.com/)** · **[Play Console](https://play.google.com/console/)** | Store submission, review policy, account-deletion requirements. |
+
 ## 💻 AI Coding Environments
 
 | | Tool | What I use it for |
 |---|---|---|
 | ★ | **[Claude Code](https://www.anthropic.com/claude-code)** | Primary agentic dev environment. |
+| ★ | **[OpenAI Codex](https://openai.com/codex/)** | Second-model adversarial review before anything public ships. It catches what Claude and I both missed. |
+| | **[t3code](https://github.com/pingdotgg/t3code)** | Multi-agent orchestration over one repo. I contribute upstream to it. |
+| | **[Cursor](https://cursor.com/)** | Editor-native agent work. |
 | | **[Warp](https://www.warp.dev/)** | Agentic terminal. |
 | | **[Windsurf](https://windsurf.com/)** · **[Kiro](https://kiro.dev/)** · **[Factory](https://factory.ai/)** · **[Qoder](https://qoder.com/)** · **[Cosine](https://cosine.sh/)** · **[Kilo Code](https://kilocode.ai/)** | Evaluated AI IDEs / agents. |
 | | **[Replit](https://replit.com/)** · **[Bolt.new](https://bolt.new/)** · **[Blink](https://blink.new/)** | Prototyping sandboxes. |
@@ -152,6 +165,7 @@
 
 | Tool | What I use it for |
 |---|---|
+| ★ **[PostHog](https://posthog.com/)** | Product analytics — funnels on the paths that actually matter, self-hostable if the data is sensitive. |
 | **[Stripe](https://stripe.com/)** | Payments & billing. |
 | **[RevenueCat](https://www.revenuecat.com/)** | In-app subscriptions. |
 | **[Mapbox](https://www.mapbox.com/)** | Maps / geodata. |
@@ -162,5 +176,5 @@
 ---
 
 <div align="center">
-<sub>Maintained by <a href="https://github.com/kushaim">Carlos Jimenez</a> — Forward-Deployed / Applied AI Engineer.<br/>Curated from a working practitioner's toolbox; opinions are field notes, not endorsements.</sub>
+<sub>Maintained by <a href="https://github.com/CDVolvik">Carlos Jimenez</a> — Forward-Deployed / Applied AI Engineer.<br/>Curated from a working practitioner's toolbox; opinions are field notes, not endorsements.</sub>
 </div>
