@@ -9,7 +9,7 @@
 <sub>Not a link dump — every tool here I've shipped with, run in production, or evaluated hands-on for a real project. **★ = day-to-day core.**</sub>
 
 [![Profile](https://img.shields.io/badge/GitHub-CDVolvik-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/CDVolvik)
-[![Flagship](https://img.shields.io/badge/Flagship-practice--fusion--mcp-0a0a14?style=for-the-badge&logo=fhir&logoColor=white)](https://github.com/CDVolvik/practice-fusion-mcp)
+[![Flagship](https://img.shields.io/badge/Flagship-practice--fusion--mcp-0a0a14?style=for-the-badge)](https://github.com/CDVolvik/practice-fusion-mcp)
 [![Website](https://img.shields.io/badge/R21-Digital-E94560?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.r21digital.com/)
 
 </div>
@@ -22,16 +22,16 @@
 
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
 ![OpenRouter](https://img.shields.io/badge/OpenRouter-6467F2?style=flat-square&logo=openrouter&logoColor=white)
-![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square&logo=groq&logoColor=white)
+![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square)
 ![MCP](https://img.shields.io/badge/MCP-0a0a14?style=flat-square)
-![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=flat-square&logo=pinecone&logoColor=white)
+![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=flat-square)
 ![Make](https://img.shields.io/badge/Make-6D00CC?style=flat-square&logo=make&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 ![ElevenLabs](https://img.shields.io/badge/ElevenLabs-000000?style=flat-square&logo=elevenlabs&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
 
 </div>
 
@@ -47,6 +47,7 @@
 | | **[OpenAI](https://openai.com/api/)** | GPT models via the API. |
 | | **[Google AI Studio / Gemini](https://aistudio.google.com/)** · **[Vertex AI](https://cloud.google.com/vertex-ai)** | Gemini models, prompt tooling, GCP-hosted inference. |
 | | **[Mistral AI](https://mistral.ai/)** | Open-weight models. |
+| | **[DeepSeek](https://www.deepseek.com/)** | Cheap, capable drafting. I reach it through OpenRouter rather than direct. |
 | | **[Moonshot / Kimi](https://platform.moonshot.ai/)** | Long-context model API. |
 | | **[xAI / Grok](https://x.ai/)** | Grok model console. |
 | | **[Hugging Face](https://huggingface.co/models)** | Model hub, hosted inference, Spaces. |
@@ -167,10 +168,10 @@
 |---|---|
 | ★ **[PostHog](https://posthog.com/)** | Product analytics — funnels on the paths that actually matter, self-hostable if the data is sensitive. |
 | **[Stripe](https://stripe.com/)** | Payments & billing. |
+| **[x402](https://www.x402.org/)** | Agent-payment standard. I [built a server on it](https://github.com/CDVolvik/pr-legislative-x402) so an agent can pay per call without an account. |
 | **[RevenueCat](https://www.revenuecat.com/)** | In-app subscriptions. |
 | **[Mapbox](https://www.mapbox.com/)** | Maps / geodata. |
 | **[Twelve Data](https://twelvedata.com/)** | Market data API. |
-| **[Apollo](https://www.apollo.io/)** | B2B data + enrichment. |
 | **[PageSpeed Insights](https://pagespeed.web.dev/)** · **[Search Console](https://search.google.com/search-console)** | Performance + GEO/SEO. |
 
 ---
